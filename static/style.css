@@ -1,0 +1,87 @@
+:root {
+  font-family: system-ui, sans-serif;
+  color: #172b27;
+  background: #f3f6f4;
+  color-scheme: light;
+  --accent: #155b48;
+  --line: #d9e4dd;
+  --muted: #506760;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; }
+header {
+  display: flex; justify-content: space-between; align-items: center; gap: 12px;
+  padding: 14px max(20px, calc((100% - 1180px) / 2)); background: #fff;
+  border-bottom: 1px solid var(--line);
+}
+.brand, .header-actions, .section-heading, .voice-options, form, .check {
+  display: flex; align-items: center; gap: 10px;
+}
+.brand { font-weight: 750; font-size: 20px; }
+.brand span { background: var(--accent); color: white; padding: 5px 10px; border-radius: 8px; }
+.brand small { color: var(--muted); font-size: 13px; font-weight: 500; }
+.tag { border: 1px solid var(--line); border-radius: 999px; padding: 4px 8px; font-size: 12px; }
+a { color: var(--accent); font-weight: 650; }
+main { max-width: 1220px; margin: auto; padding: 24px 20px; }
+.layout { display: grid; grid-template-columns: minmax(250px, 1fr) minmax(0, 2fr); gap: 14px; align-items: start; }
+.panel { background: white; border: 1px solid var(--line); border-radius: 14px; padding: 18px; }
+#desk .panel + .panel { margin-top: 14px; }
+h1, h2, p { margin: 0 0 10px; }
+h1 { font-size: 21px; }
+h2 { font-size: 18px; }
+small, .muted { color: var(--muted); }
+.muted { font-size: 14px; }
+label { font-size: 14px; font-weight: 600; }
+select, input, button {
+  color: inherit; background: #fff; border: 1px solid #bacfc1; border-radius: 7px;
+  font: inherit; padding: 8px 10px;
+}
+input[type=checkbox] { accent-color: var(--accent); }
+button { cursor: pointer; font-weight: 630; white-space: nowrap; }
+button:disabled { opacity: .52; cursor: default; }
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid #27746b; outline-offset: 2px; }
+.primary { background: var(--accent); color: white; border-color: var(--accent); }
+.secondary { background: #eef6f0; }
+.subtle { font-size: 13px; }
+.setup select, #at, .wide { display: block; margin: 6px 0 10px; width: 100%; }
+#window { margin-bottom: 10px; }
+.callback-check { margin-top: 14px; }
+dl { margin: 12px 0; display: grid; grid-template-columns: auto 1fr; gap: 5px 12px; font-size: 14px; }
+dt { color: var(--muted); }
+dd { margin: 0; }
+.section-heading { justify-content: space-between; align-items: flex-start; }
+.transcript {
+  min-height: 240px; max-height: 420px; overflow-y: auto; padding: 12px;
+  margin: 0 0 12px; background: #f5f8f6; border: 1px solid #e4ebe6;
+  border-radius: 10px; display: flex; flex-direction: column; gap: 9px;
+}
+.turn { align-self: start; max-width: 90%; background: white; border: 1px solid #e1eae3; border-radius: 9px; padding: 8px 10px; overflow-wrap: anywhere; }
+.turn[data-role="retailer"] { align-self: end; background: #e2f0e7; }
+.turn[data-role="system"] { align-self: center; font-size: 13px; font-style: italic; }
+.speaker { display: block; color: var(--muted); font-size: 12px; margin-bottom: 2px; }
+.voice-options { flex-wrap: wrap; margin-bottom: 10px; font-size: 13px; }
+form input { min-width: 0; flex: 1; }
+.record { padding: 9px 0; border-top: 1px solid var(--line); }
+.record:first-child { border-top: 0; }
+.record button { margin: 5px 5px 0 0; }
+summary { cursor: pointer; color: var(--accent); font-weight: 600; overflow-wrap: anywhere; }
+pre { overflow: auto; max-height: 320px; background: #f4f7f5; padding: 10px; border-radius: 7px; font-size: 12px; }
+table { width: 100%; border-collapse: collapse; text-align: right; font-size: 13px; font-variant-numeric: tabular-nums; }
+th, td { border-bottom: 1px solid var(--line); padding: 7px 3px; }
+th:first-child, td:first-child { text-align: left; }
+#notice { background: #fff2ce; padding: 10px 15px; border-radius: 8px; margin-bottom: 12px; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+@media (max-width: 760px) {
+  .layout { grid-template-columns: minmax(0, 1fr); }
+  .call { grid-row: 2; }
+  .brand small { display: none; }
+  #desk-form { flex-wrap: wrap; }
+}
+
+.call-actions { display: flex; flex-wrap: wrap; gap: 6px; justify-content: flex-end; }
+
+.call-status { color: var(--accent); font-size: 14px; font-weight: 650; }
+#live-notice { margin-top: 10px; }
+#live-order { display: inline-block; margin-top: 10px; }
+#transfers { margin-top: 12px; }

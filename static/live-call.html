@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Marico AI | Retailer calls</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/live-call.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="brand"><span aria-hidden="true">M</span> Marico <small>Retailer calls</small></div>
+    <div class="header-actions">
+      <span class="tag">Local simulation</span>
+      <a href="/?desk=1" target="_blank" rel="noopener">Sales desk ↗</a>
+    </div>
+  </header>
+  <main class="layout">
+    <section class="panel setup" aria-label="AI outbound call">
+      <h1 id="live-retailer">AI outbound call</h1>
+      <label for="live-target">Retailer</label>
+      <select id="live-target" disabled><option value="">Next eligible retailer</option></select>
+      <dl id="live-profile"></dl>
+      <p id="live-clock" class="muted" hidden></p>
+      <p class="call-status" id="live-status" role="status">Preparing audio…</p>
+      <button id="live-end" class="subtle" type="button" hidden>End call</button>
+      <p id="live-notice" class="muted" role="status" hidden></p>
+    </section>
+    <section class="panel call live-activity" id="live-activity">
+      <h2>Conversation</h2>
+      <div id="live-transcript" class="transcript" aria-label="Call transcript"></div>
+    </section>
+    <section class="panel order">
+      <h2 id="live-order-title">Draft order</h2>
+      <div id="live-draft" class="muted">No order items yet.</div>
+      <a id="live-order" hidden>Download confirmed order</a>
+    </section>
+    <section class="panel records">
+      <h2>Call records</h2>
+      <div id="live-records" class="muted">No call records yet.</div>
+    </section>
+  </main>
+</body>
+</html>
