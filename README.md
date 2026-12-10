@@ -10,7 +10,7 @@ Use Python 3.10 or later. Keep `Marico_Synthetic_Data.xlsx` alongside `app.py`.
 
    ```bash
    python3 -m venv .venv
-   .venv/bin/python -m pip install -r requirements-voice.txt
+   .venv/bin/python -m pip install -r requirements.txt
    .venv/bin/python app.py prepare-voice
    ```
 

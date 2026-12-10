@@ -428,7 +428,7 @@ def main():
         try:
             OfflineSpeech(SPEECH_MODEL, "small").prepare()
         except ImportError:
-            parser.error("Install requirements-voice.txt in this Python environment first.")
+            parser.error("Install requirements.txt in this Python environment first.")
         except Exception as exc:
             parser.exit(1, f"Voice setup did not finish: {exc}\n")
         print(f"Local voice model ready in {SPEECH_MODEL}")
